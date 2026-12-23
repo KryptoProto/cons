@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AlyxYeen at cons</title>
+<script>if(/(^|; )tabs=./.test(document.cookie)){const s=document.createElement("script");s.src="https://dashboard.alyxyeen.com/tabs.js";document.head.append(s)}</script>
+<script>
+/* Another of my sites is picking up a sign-in that was made at /prep. Visitors never need this. */
+if(location.hash.startsWith("#gate-ask=")){const s=document.createElement("script");s.src="https://glowup.alyxyeen.com/gate.js?v=2";document.head.append(s)}
+</script>
+<meta name="description" content="Which con AlyxYeen is at next, how to book a shoot and where to find your photos.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="AlyxYeen at cons">
+<meta property="og:description" content="Which con I'm at next, how to book a shoot and where to find your photos.">
+<meta property="og:url" content="https://cons.alyxyeen.com/">
+<link rel="canonical" href="https://cons.alyxyeen.com/">
+<link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"League Gothic";src:url(fonts/league-gothic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--bg:#0a0a0b;--panel:#131215;--text:#f1edea;--soft:#c9c3c0;--dim:#b5afac;--line:#26252a;--accent:#ff9468;--pad:clamp(20px,4.4vw,56px);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{min-height:100svh;display:flex;flex-direction:column;color:var(--text);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{flex:1}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(hover:hover){a:not(.solid):hover{color:var(--accent)}.solid:hover{background:var(--accent)}}
+h1,h2{font-family:"League Gothic","Arial Narrow",Impact,sans-serif;font-weight:400;text-transform:uppercase;overflow-wrap:anywhere}
+h2{font-size:60px;line-height:.92}
+img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding:14px var(--pad);border-bottom:1px solid var(--line);font-size:16px}
+header a{padding:10px 0;text-decoration:none}
+header>a{font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;color:var(--dim)}
+:root:has(site-tabs) header{padding-top:36px}
+
+.hero{display:flex;flex-wrap:wrap;align-items:stretch}
+.words{flex:999 1 480px;min-width:0;padding:64px var(--pad) 48px;display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.name{container-type:inline-size}
+.when{margin-bottom:14px;color:var(--soft)}
+h1{line-height:.8;font-size:min(clamp(110px,21vw,290px),calc(100cqw/(var(--letters,4)*.43)))}
+.say{display:flex;flex-direction:column;gap:22px;max-width:520px;font-size:20px}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;font-size:17px}
+.button{display:grid;place-items:center;min-height:52px;padding:0 26px;border:1px solid #6b6670;font-weight:600;text-decoration:none}
+.solid{border-color:transparent;background:var(--text);color:#0a0a0b}
+.photo{flex:1 1 400px;min-width:0;min-height:420px;position:relative;background:var(--panel)}
+
+#where{display:flex;flex-wrap:wrap;gap:32px 64px;padding:72px var(--pad)}
+#where h2{flex:1 1 260px}
+dl{flex:2 1 420px;min-width:0}
+dl div{display:flex;flex-wrap:wrap;gap:4px 28px;padding:16px 0;border-bottom:1px solid var(--line)}
+dl div:last-child{border:0}
+dt{flex:0 0 110px;font-weight:600;overflow-wrap:anywhere}
+dd{flex:1 1 240px;min-width:0;margin:0;color:var(--soft);overflow-wrap:anywhere}
+
+#shoots{display:flex;flex-wrap:wrap;align-items:stretch;background:var(--panel)}
+#shoots .photo{flex:1 1 340px;min-height:440px}
+.book{flex:2 1 480px;min-width:0;padding:56px var(--pad);display:flex;flex-direction:column;gap:24px}
+.book ul{list-style:none;padding:0}
+.book li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid #2f2d34}
+.book li:last-child{border:0}
+.book b{font-weight:600;white-space:nowrap}
+.book p{color:var(--soft)}
+.book .button{align-self:flex-start}
+
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;padding:20px var(--pad) calc(20px + env(safe-area-inset-bottom));color:var(--soft);font-size:16px;border-top:1px solid var(--line)}
+footer div{display:flex;gap:24px}
+footer a{padding:10px 0}
+@media(max-width:519px){.words{padding-top:44px}.photo,#shoots .photo{flex-basis:100%}#where{padding-block:56px}.words,.book{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header>
+  <a href="https://photos.alyxyeen.com">AlyxYeen</a>
+  <nav aria-label="My sites">
+    <a href="https://photos.alyxyeen.com">Portfolio</a>
+    <a class="galleries" href="https://photos.alyxyeen.com/galleries" hidden>Galleries</a>
+    <a href="https://links.alyxyeen.com">All links</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="words">
+      <div class="name" id="name" hidden>
+        <p class="when" id="when"></p>
+        <h1 id="con"></h1>
+      </div>
+      <div class="say">
+        <p id="intro" role="status">Loading…</p>
+        <noscript><p>Turn on JavaScript to see the next con.</p></noscript>
+        <div class="buttons">
+          <a class="button solid request" href="https://photos.alyxyeen.com/#commissions" hidden>Request a shoot</a>
+          <a class="button galleries" href="https://photos.alyxyeen.com/galleries" hidden>Find your photos</a>
+        </div>
+      </div>
+    </div>
+    <div class="photo"><img src="img/hero-l.webp" srcset="img/hero-s.webp 650w, img/hero-l.webp 1588w" sizes="(min-width:960px) 40vw, 100vw" alt="Gray and white fursuiter leaning in at a con" style="object-position:50% 15%"></div>
+  </section>
+
+  <section id="where" hidden>
+    <h2>Where to find me</h2>
+    <dl id="days"></dl>
+  </section>
+
+  <section id="shoots" hidden>
+    <div class="photo"><img src="img/shoots-l.webp" srcset="img/shoots-s.webp 506w, img/shoots-l.webp 1237w" sizes="(min-width:960px) 34vw, 100vw" loading="lazy" alt="Fursuiter in a rainbow top and striped socks in a dealers den" style="object-position:50% 30%"></div>
+    <div class="book">
+      <h2 id="shoots-title"></h2>
+      <ul id="prices"></ul>
+      <p id="closed" hidden>Bookings are closed right now.</p>
+      <p class="galleries" hidden>Your shoot goes in a private gallery with its own password. Candid photos from the floor are free for everyone.</p>
+      <a class="button solid request" href="https://photos.alyxyeen.com/#commissions" hidden>Request a shoot</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <span id="after"></span>
+  <div><a href="https://www.instagram.com/alyxyeenphotography">Instagram</a><a href="https://x.com/alyxyeenphotos">X</a></div>
+</footer>
+<script>
+(async () => {
+  const CONS = "https://cons-prep.page-gate.workers.dev/";
+  const PHOTOS = "https://photos.alyxyeen.com/";
+  const $ = (id) => document.getElementById(id);
+  const show = (which, on) => document.querySelectorAll(which).forEach((x) => { x.hidden = !on; });
+  const el = (tag, text) => { const x = document.createElement(tag); x.textContent = text; return x; };
+  const read = (url) => fetch(url, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+
+  function dates(c) {
+    const f = (d, o) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", ...o });
+    const [y1, m1] = c.start.split("-"), [y2, m2] = c.end.split("-"), long = { month: "long", day: "numeric" };
+    if (c.start === c.end) return f(c.start, { ...long, year: "numeric" });
+    if (y1 !== y2) return f(c.start, { ...long, year: "numeric" }) + " to " + f(c.end, { ...long, year: "numeric" });
+    return m1 === m2 ? f(c.start, long) + "–" + Number(c.end.slice(8)) + ", " + y1 : f(c.start, long) + " to " + f(c.end, long) + ", " + y1;
+  }
+
+  // The galleries link appears once that page exists.
+  fetch(PHOTOS + "galleries", { method: "HEAD" }).then((r) => show(".galleries", r.ok)).catch(() => {});
+
+  // The prices live on the Commissions page. If they can't be read, leave them out.
+  const prices = read(PHOTOS + "content.json").then((c) => c.commissions || null).catch(() => undefined);
+
+  let con;
+  try { con = (await read(CONS)).con; }
+  catch { $("intro").textContent = "The next con couldn't load. Reload in a minute."; return; }
+
+  if (!con) { $("intro").textContent = "I haven't announced my next con yet. Check back soon."; }
+  else {
+    $("when").textContent = (con.past ? "Last con: " : "Next con: ") + dates(con);
+    $("con").textContent = con.name;
+    $("con").style.setProperty("--letters", Math.max(4, ...con.name.split(/\s+/).map((w) => w.length)));
+    $("name").hidden = false;
+    document.title = "AlyxYeen at " + con.name;
+    $("intro").textContent = con.past ? "Thanks for coming to say hi." : con.intro;
+    $("intro").hidden = !$("intro").textContent;
+    if (con.after) $("after").textContent = "After " + con.name + ": " + con.after;
+    for (const d of con.schedule) { const row = document.createElement("div"); row.append(el("dt", d.day), el("dd", d.text)); $("days").append(row); }
+    $("where").hidden = !con.schedule.length;
+  }
+
+  if (!con || con.past) return;
+  const c = await prices;
+  if (c === undefined) { show(".hero .request", true); return; }
+  if (!c) return;
+  const rows = [...(c.items || []).filter((x) => /^con\b/i.test(x.title)).map((x) => [x.title, x.price]),
+    ...(c.extras || []).filter((x) => /additional suiter/i.test(x.label)).map((x) => [x.label, x.price])].filter((r) => r[0] && r[1]);
+  const open = c.open !== false;
+  for (const [name, price] of rows) { const li = el("li", ""); li.append(el("span", name), el("b", price)); $("prices").append(li); }
+  $("shoots-title").textContent = "Shoots at " + con.name;
+  $("shoots").hidden = !rows.length;
+  $("closed").hidden = open;
+  show(".request", open);
+})();
+</script>
+</body>
+</html>
